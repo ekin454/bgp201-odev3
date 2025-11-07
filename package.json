@@ -1,0 +1,19 @@
+{
+  "name": "bgp201-odev3",
+  "version": "1.0.0",
+  "description": "BGP201 TypeScript Ödevi 3",
+  "main": "dist/Soru1.js",
+  "scripts": {
+    "build": "tsc",
+    "check": "tsc --noEmit",
+    "start": "npx ts-node src/Soru1.ts"
+  },
+  "keywords": [],
+  "author": "Ekin",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^22.8.4",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.5"
+  }
+}
